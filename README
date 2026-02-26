@@ -1,0 +1,1129 @@
+Mono path[0] = 'D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/Managed'
+Mono config path = 'D:/SteamLibrary/steamapps/common/RimWorld/MonoBleedingEdge/etc'
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+Initialize engine version: 2022.3.35f1 (011206c7a712)
+[Subsystems] Discovering subsystems at path D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/UnitySubsystems
+GfxDevice: creating device client; threaded=1; jobified=0
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce RTX 5060 Ti (ID=0x2d04)
+    Vendor:   NVIDIA
+    VRAM:     16050 MB
+    Driver:   32.0.15.9186
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  4.596 seconds
+- Finished resetting the current domain, in  0.001 seconds
+<RI> Initializing input.
+<RI> Input initialized.
+<RI> Initialized touch support.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+UnloadTime: 0.582200 ms
+RimWorld 1.6.4633 rev1261
+Created WorkshopItem for 2361775777 but there is no folder for it.
+Created WorkshopItem for 3092901875 but there is no folder for it.
+Mod Vanilla Races Expanded - Phytokin - Anima Theme dependency (vanillaracesexpanded.phytokin) needs to have <downloadUrl> and/or <steamWorkshopUrl> specified.
+Mod EDF Mechs dependency (aoba.exosuit.framework) needs to have <downloadUrl> and/or <steamWorkshopUrl> specified.
+More than one value for a same version of List`1 named modDependenciesByVersion
+Mod TasteOfVanilla-ish Doom Retexture dependency (Mlie.DoomFactions) needs to have <downloadUrl> and/or <steamWorkshopUrl> specified.
+Tried loading mod with the same packageId multiple times: dame.thermocore. Ignoring the duplicates.
+D:\SteamLibrary\steamapps\workshop\content\294100\2110964897
+D:\SteamLibrary\steamapps\workshop\content\294100\2558276867
+Tried loading mod with the same packageId multiple times: dame.hotmeals. Ignoring the duplicates.
+D:\SteamLibrary\steamapps\workshop\content\294100\2110968173
+D:\SteamLibrary\steamapps\workshop\content\294100\2558277446
+Mod Real Ruins dependency (brrainz.harmony) needs to have <downloadUrl> and/or <steamWorkshopUrl> specified.
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E371FA9840.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3720AC0C0.dll
+Prepatcher: Starting... (vanilla load took 58.86492s)
+Prepatcher: Game processing took 413.7102ms
+Prepatcher: Serializing patched assemblies
+Prepatcher: Serializing took 1443.3855ms
+Prepatcher: Setting refonly
+Prepatcher: Loading patched assemblies
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E380009040.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E1AF249040.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E372635010.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E372644020.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E361430020.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E372651C30.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E37265D040.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E372F5AC30.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E372668050.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E372672A60.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E372E3D020.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E372FDFA40.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E372F4B030.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3734F8020.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E37287A2A0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E37358F020.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3734FB630.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E372F4F040.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E372159E60.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E37215D870.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E373064050.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3730EA660.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E1AF4B6040.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E373151D40.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E373179B50.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E373181760.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E373591630.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3731A9D70.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3735C9C40.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E1AF68F040.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3735F7050.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3736C4E70.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3736F0280.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E37348A120.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3736F3A90.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3731C1F80.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3731C8B90.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3732680E0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E37327E0F0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E37310FE90.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E36BAE8A50.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3731CC1A0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E37268B8A0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E372693AB0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E363E8C020.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3737548B0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3737A0AC0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3737A7AD0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3737AD4E0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E37258A0B0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E37311AEB0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3737B04F0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3722B6030.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3737B9700.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3728E9C40.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3737C4910.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3737E1120.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3737EC730.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E373807740.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E37380F750.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E37345DC90.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E372288020.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E37381A360.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E1AF7E2040.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E373823F70.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E373842580.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E37384EF90.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3738573A0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E36BAECA90.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E37385B3B0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E37385D7C0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E373494170.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E363E93880.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E37388F4A0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E37348E140.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3738B52B0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E373875BD0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3738B98C0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E33DF82D70.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3738CF6E0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3739312F0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E373959B00.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E373967910.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3739C8320.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3738781E0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E37387ADF0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3739DF930.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3739ED340.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3739EED50.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3739FCF60.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E37287C4B0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E373A01970.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E373A0C580.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E373A10190.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E373A157A0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E373A3CBC0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E373A45FD0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E373A599E0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E373A5FBF0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E373A64C00.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E373A67810.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E373A78620.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E373ABE430.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E373AE5020.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E373AEB430.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E373AF6840.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E373AF8250.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E373AFF460.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E373B01A70.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E373B05C80.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E373B0A890.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E363E99CD0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E373B206A0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E373B326B0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E373B368C0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E373B4B2D0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E37287E6C0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E373B4DEE0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E373B5DCF0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E373B68300.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E373B71F20.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E373BC8530.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E373BD7740.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E373C04950.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E373C0DB70.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E373C10980.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E36BAEDAA0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E373C14190.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E373C22BA0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E373C481B0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E373C4E1D0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E373C51FE0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E373C61DF0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E373C63600.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E373C70C10.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E380F20080.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E380F28E90.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E380F3A0A0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E380F42CB0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E33DF85190.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E37349A1A0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E373C76A20.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E380F54AC0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E380FED980.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E38100B590.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E380FAB6D0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E38100CDA0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3810319B0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E1AF91F040.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381046BC0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381EF0040.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E380FC46F0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381058620.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3810785E0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381081DF0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381084A00.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381086610.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E38108E620.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381090030.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3810B8E40.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3810DD010.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3810E1820.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3810E5630.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E38112B010.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381132C20.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E33DF875B0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381138A30.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E38113C440.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E38113EE50.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381148260.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381173E70.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381179080.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E31B9AA3B0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E38117F490.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3811836A0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E38118C0B0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3811BA2C0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3811C0CD0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3811CFEE0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3811D4EF0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3811D9300.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3811DFB10.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3811F3F20.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3811F6530.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3811F9B40.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3811FD950.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381201160.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381213770.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381233980.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E38128C590.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3812C0BA0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3812ECBB0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3812F7DC0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3813111D0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381317DF0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381320800.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E38132A810.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E38133E030.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E38105C250.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381342240.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E38134DC50.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381356E60.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E38136A270.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E38136F880.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381379E90.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3813F30A0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3813FACC0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3814016D0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3814062E0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E38141DEF0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381425900.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E38142E110.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381435B20.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381484340.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3814A8F50.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3814C1560.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3814D4970.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3814FFF80.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E38154F590.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381557BA0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E38155A1B0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381567DC0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E38156D9D0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381581BF0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E372878090.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381599810.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3815ADA20.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3815B4630.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3815B8440.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3815BCC60.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3815C5E70.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3815F5880.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381601490.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E38160A0A0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E38162F6B0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E38163FAC0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3816566D0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E38165DEE0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381660EF0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381672B00.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E38168F520.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3816D6930.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3816FAB40.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3816FED50.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E38172DD70.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381766B80.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3817BBD90.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3817D81A0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E373454060.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3817EA7B0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3818077C0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381809BD0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3818121E0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381817FF0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381826800.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E38182E610.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381835020.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E38184BE30.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E38185C0B0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E38185EAC0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E38105AE40.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3818684D0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E38186F2E0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381889010.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3818B9220.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3818D3630.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E37349E1C0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E37258E2E0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3728808D0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3818EFC40.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3818FF850.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381904060.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381947010.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381951020.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E38195A830.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381965C40.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381967650.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E38196BE60.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E38196DC70.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3819A6280.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3819AD490.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3819BA8A0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3819D50B0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3819D68C0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3819E82D0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E372889110.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3819FB4E0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3819FDEF0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381A25700.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381A4DF10.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381A5A720.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381A5D930.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381A7A140.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381A9FF50.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E37258F8F0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381AAC580.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381AB0B90.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E373457470.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381AB45A0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381AB95C0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381ABB3D0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381ABFBE0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381ADC9F0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381AFDE00.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381B01410.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381B0D220.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381B16430.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381B88010.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381B89E20.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381BB3230.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381BEA040.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381C13050.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381C2AC60.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381C2D070.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381CC4A80.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381CCE290.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3821EE040.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3734610A0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381CD8EA0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381CDEAB0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381D050C0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381D07CE0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381D0D2F0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381D12500.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381D1A310.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E37258B6C0.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381D2FF20.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381D6A130.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381D7FB40.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381D82D50.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381D87D60.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381D8E370.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E381E0A580.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E33DF83F80.dll
+Prepatcher: Done loading
+RimWorld 1.6.4633 rev1261
+Created WorkshopItem for 2361775777 but there is no folder for it.
+Created WorkshopItem for 3092901875 but there is no folder for it.
+Mod Vanilla Races Expanded - Phytokin - Anima Theme dependency (vanillaracesexpanded.phytokin) needs to have <downloadUrl> and/or <steamWorkshopUrl> specified.
+Mod EDF Mechs dependency (aoba.exosuit.framework) needs to have <downloadUrl> and/or <steamWorkshopUrl> specified.
+More than one value for a same version of List`1 named modDependenciesByVersion
+Mod TasteOfVanilla-ish Doom Retexture dependency (Mlie.DoomFactions) needs to have <downloadUrl> and/or <steamWorkshopUrl> specified.
+Tried loading mod with the same packageId multiple times: dame.thermocore. Ignoring the duplicates.
+D:\SteamLibrary\steamapps\workshop\content\294100\2110964897
+D:\SteamLibrary\steamapps\workshop\content\294100\2558276867
+Tried loading mod with the same packageId multiple times: dame.hotmeals. Ignoring the duplicates.
+D:\SteamLibrary\steamapps\workshop\content\294100\2110968173
+D:\SteamLibrary\steamapps\workshop\content\294100\2558277446
+Mod Real Ruins dependency (brrainz.harmony) needs to have <downloadUrl> and/or <steamWorkshopUrl> specified.
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E383F4F490.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E388A56D80.dll
+Prepatcher: Restarted with the patched assembly, going silent.
+[FasterGameLoading] Texture cache cleared.
+[VBE] RimThemes detected, activating compatibility...
+[VBE] Unpatching RimThemes background patch...
+[AutoParking] Harmony patches have been applied successfully.
+[Bed Rest For Food Poisoning] Loaded.
+Adding support for Colony Groups
+getterMethodInfo: System.Collections.Generic.Dictionary`2[RimWorld.Bill_Production,TacticalGroups.PawnGroup] get_BillsSelectedGroup()
+[ETF_CryptoExpansion] Harmony patches applied (PatchAll)
+DubsMintMenus v1.3.1086
+[V1024-EBF-L] Elite Bionics Framework Legacy Manager starting up with RimWorld version as 1.6.9438.37837
+[V1024-EBF] Elite Bionics Framework, starting up. Hopefully the patches work.
+[V1024-EBF] Precautionary super-early patching of DamageWorker_Blunt. This is to handle a known edge-case. 
+Fluffy Breakdowns :: Initialized
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001E3CE153020.dll
+[1.6]Graphics Setter - Loaded
+[Interaction Bubbles v4.2] Initialized
+RenameColony :: Postfixed
+RimSaves NX rev27
+null texture passed to GUI.DrawTexture
+null texture passed to GUI.DrawTexture
+RimThemes NX rev10
+Tried to get SoundDef named Message_TaskCompletion, but sound defs aren't loaded yet (is it a static variable initialized before play data?).
+null texture passed to GUI.DrawTexture
+<color=#00FFFFFF>The almighty power of Harmony has been initialized by the humble mod creator BlueEagle421</color>
+[Visible Wealth] Loaded.
+<color=#1c6beb>[KeyzAllowUtilities]</color> Loading KeyzAllowUtilities
+[Analyzer] Loaded version 1.6.0 rev 1
+[MeleeAnim] Hello, world!
+Build date: 8/30/2025 10:22 AM
+Loaded assemblies (10):
+0BetterFloatMenu, Version=16.0.0.0, Culture=neutral, PublicKeyToken=null,
+0ColourPicker, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null,
+AMRetextureSupport, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null,
+Meta.Numerics, Version=3.1.0.0, Culture=neutral, PublicKeyToken=67d25c65a6631347,
+ModRequestAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null,
+ModRequestAPI.Models, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null,
+Unity.Newtonsoft.Json, Version=7.0.0.0, Culture=neutral, PublicKeyToken=null,
+zAnimationMod, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null,
+zz.AM.PerformanceOptimizerPatch, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null,
+AM.VehiclesPatch, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+[MeleeAnim] Scanning 454 mods for animation data...
+[MeleeAnim] Found 1 mod folders with animation data, total 69 loadable files.
+[MeleeAnim] [Perf.Opt] Loaded Performance Optimizer patch!
+[MeleeAnim] [Perf.Opt] Successfully patched and disabled buggy optimizations.
+[MeleeAnim] [Vehicle Framework Patch] Loaded vehicle framework patch!
+ReSplice: Core 1.0.2-Shelley-rev2
+ReGrowth 2 5.1-rev4
+ReSplice: Charmweavers 2.0-Mantis-rev4
+ReBuild: Doors and Corners 1.5-Miller-rev1
+null texture passed to GUI.DrawTexture
+"WalkerGear.Building_EjectorBay" => Exosuit.Building_EjectorBay,
+"WalkerGear.JobDriver_GetInEjector" => Exosuit.JobDriver_GetInEjector,
+"WalkerGear.WalkerGear_Core" => Exosuit.Exosuit_Core,
+"WalkerGear.PawnRenderNodeWorker_WeaponOnGantry" => Exosuit.PawnRenderNodeWorker_WeaponOnGantry,
+"WalkerGear.CompProperties_BuildingExtraRenderer" => Exosuit.CompProperties_BuildingExtraRenderer,
+"WalkerGear.CompApparelForcedWeapon" => Exosuit.CompApparelForcedWeapon,
+"WalkerGear.CompProperties_WalkerComponent" => Exosuit.CompProperties_ExosuitModule,
+"WalkerGear.CompProperties_ForceUseWeapon" => Exosuit.CompProperties_ForceUseWeapon,
+"WalkerGear.CompProperties_LaunchExhaust" => Exosuit.CompProperties_LaunchExhaust,
+"WalkerGear.CompProperties_ProjectileFleckEmitter" => Exosuit.CompProperties_ProjectileFleckEmitter,
+"WalkerGear.CompProperties_MeleeSweep" => Exosuit.CompProperties_MeleeSweep,
+"WalkerGear.Projectile_Parabola" => Exosuit.Projectile_Parabola,
+"WalkerGear.ModExtForceApparelGen" => Exosuit.ModExtForceApparelGen,
+"WalkerGear.ModExtension_NoIdeoApparel" => Exosuit.ModExtension_NoIdeoApparel,
+"WalkerGear.ModExtWalkerCore" => Exosuit.ExosuitExt,
+"WalkerGear.ApparelRenderOffsets" => Exosuit.ApparelRenderOffsets,
+"WG_WalkerGearLayer_Core" => ExosuitLayer_Core,
+"WG_WalkerGearLayer_Utility" => ExosuitLayer_Utility,
+"WG_WalkerGearLayer" => ExosuitLayer_Attach
+[Corpse Starch - Start of stack trace]
+Verse.PatchOperationRemove(xpath="Defs/ThingDef[defName="Hopper"]/placeWorkers/li[text()="CorpseStarch.PlaceWorker_NextToCorpseHopperAccepter, CorpseStarch"]"): Failed to find a node with the given xpath
+[End of stack trace]
+Source file: D:\SteamLibrary\steamapps\workshop\content\294100\3567574370\1.6\Patches\RestrictHopperPlaceWorker.xml
+[Simple Prosthetics Rebalance - Start of stack trace]
+Verse.PatchOperationReplace(xpath="Defs/HediffDef[defName = "FSFBionicJaw"]/addedPartProps/partEfficiency"): Failed to find a node with the given xpath
+Verse.PatchOperationSequence: Error in the operation at position=1
+Verse.PatchOperationFindMod([FSF] Vanilla Bionics Expansion): Error in <match>
+[End of stack trace]
+Source file: D:\SteamLibrary\steamapps\workshop\content\294100\2973240489\Patches\VBE_Patches.xml
+[Progression: Warfare - Start of stack trace]
+Verse.PatchOperationReplace(xpath="Defs/ResearchProjectDef[defName="VWE_Longbow"]/description"): Failed to find a node with the given xpath
+[End of stack trace]
+Source file: D:\SteamLibrary\steamapps\workshop\content\294100\3422293321\Mods and Shit\VE Weapons\Patches\ve weapons research patches.xml
+NQoL---------------------------------------------------------------------------------------------------------------------------------------------------------NQoL
+NQoL - XML Patches Start: 03:59:15
+NQoL - Checking for mod overlap issues... You can disable these warnings in the settings.
+NQoL - Replacing: 'TableButcher' mask with a fixed version.
+NQoL [W] - Tried to fix the 'TableButcher' 'shaderType' but it was already fixed! (NQoL_S_FixMasking)
+NQoL - Replaced: '91' 'CompEggLayer' comps with 'NQoL_CompEggLayer'
+NQoL - Replacing: 'CompHoldingPlatformTarget' with 'NQoL_CompHoldingPlatformTarget'
+NQoL - Replacing: 'Hediff_Pregnant' with 'NQoL_Hediff_Pregnant'
+NQoL [W] - Failed to patch: 'WallLamp'! (NiilosQoL_Settings_Group_Wall_Lamps)
+NQoL [W] - Failed to group: 'ToolCabinetA'! - Was it missing, already grouped or made stuffable? (NiilosQoL_Settings_Group_Linkables)
+NQoL [W] - Failed to group: 'ToolCabinetB'! - Was it missing, already grouped or made stuffable? (NiilosQoL_Settings_Group_Linkables)
+NQoL [W] - Failed to group: 'ToolCabinetC'! - Was it missing, already grouped or made stuffable? (NiilosQoL_Settings_Group_Linkables)
+NQoL [W] - Failed to group: 'ToolCabinet'! - Was it missing, already grouped or made stuffable? (NiilosQoL_Settings_Group_Linkables)
+NQoL [W] - Failed to group: 'MultiAnalyzer'! - Was it missing, already grouped or made stuffable? (NiilosQoL_Settings_Group_Linkables)
+NQoL [W] - Failed to group: 'AdvancedMultiAnalyzer'! - Was it missing, already grouped or made stuffable? (NiilosQoL_Settings_Group_Linkables)
+NQoL [W] - Failed to group: 'VFE_SmallBattery' was it made stuffable or grouped by some other mod? (NiilosQoL_Settings_Group_Batteries)
+NQoL [W] - Failed to patch: 'ChemfuelPoweredGenerator'! (NiilosQoL_Settings_Group_Generators)
+NQoL [W] - Failed to patch: 'SolarGenerator'! (NiilosQoL_Settings_Group_Generators)
+NQoL [W] - Failed to patch: 'WatermillGenerator'! (NiilosQoL_Settings_Group_Generators)
+NQoL [W] - Failed to patch: 'GeothermalGenerator'! (NiilosQoL_Settings_Group_Generators)
+NQoL [W] - Failed to patch 'Darktorch'! (NiilosQoL_Settings_Group_Torches)
+NQoL [W] - Failed to patch 'DarktorchFungus'! (NiilosQoL_Settings_Group_Torches)
+NQoL [W] - Failed to group: 'TrapIEDBase'! (NiilosQoL_Settings_Group_IEDs)
+NQoL [W] - Failed to group: 'Vanilla Furniture Expanded - Security' - 'VFES_BuildableShieldGeneratorBase'! (NiilosQoL_Settings_Group_Shield_Generators)
+NQoL Notice - Better Vanilla Masking | Niilo's QoL - Have overlapping functionality! - Fix some vanilla texture masks.
+NQoL - XML Patches Done: 03:59:22
+NQoL---------------------------------------------------------------------------------------------------------------------------------------------------------NQoL
+Parsed 1.5 as int.
+Parsed 0.1 as int.
+Parsed 0.1 as int.
+Parsed 0.1 as int.
+Parsed 0.1 as int.
+Parsed 1.5 as int.
+Could not find a type named VFECore.Abilities.Ability_Blank
+Exception loading def from file (unknown): System.ArgumentException: Could not find type named VFECore.Abilities.AbilityExtension_Hediff from node <li Class="VFECore.Abilities.AbilityExtension_Hediff"><hediff>EMDG_Healing_DiseasedHealing_VPE</hediff></li>
+Parameter name: node
+[Ref 8572ECF2]
+  at Verse.DirectXmlToObjectNew.ResolveTypeForNode (System.Type defaultType, System.Xml.XmlNode node) [0x0005a] in <46372f5dadbf4af8939e608076251180>:0 
+(wrapper dynamic-method) Verse.DirectXmlToObjectNew+DummyTypeToHoldDynamicMethods.ParseAndSetListField_Verse_DefModExtension(object,System.Reflection.FieldInfo,System.Xml.XmlNode,System.Type)
+(wrapper dynamic-method) Verse.DirectXmlToObjectNew+DummyTypeToHoldDynamicMethods.ParseAndReturnDef_VEF_Abilities_AbilityDef(int,int,System.Xml.XmlNode,System.Type)
+  at Verse.DirectXmlToObjectNew.DefFromNodeNew (System.Xml.XmlNode node, Verse.LoadableXmlAsset loadingAsset) [0x0015f] in <46372f5dadbf4af8939e608076251180>:0 
+    - PREFIX SmashPhil.VehicleFramework: Boolean SmashTools.Patching.Patch_XmlParsing:PreProcessAttributesOnDef(Def& __result, XmlNode node)
+    - PREFIX Dubwise.DubsBadHygiene: Boolean DubsBadHygiene.DubsBadHygieneMod:Prefix(XmlNode node, LoadableXmlAsset loadingAsset, Def& __result)
+    - PREFIX Dubwise.DubsCentralHeating: Boolean DubsCentralHeating.DubsCentralHeatingMod:Prefix(XmlNode node, LoadableXmlAsset loadingAsset, Def& __result)
+    - POSTFIX SmashPhil.VehicleFramework: Void SmashTools.Patching.Patch_XmlParsing:ReadCustomAttributesOnDef(XmlNode node)
+Could not find a type named VFECore.Abilities.Ability_Blank
+Exception loading def from file (unknown): System.ArgumentException: Could not find type named VFECore.Abilities.AbilityExtension_Hediff from node <li Class="VFECore.Abilities.AbilityExtension_Hediff"><hediff>EMTS_Healing_TemporalManipulation_VPE</hediff></li>
+Parameter name: node
+[Ref 8572ECF2] Duplicate stacktrace, see ref for original
+[Corpse Starch] Patch operation Verse.PatchOperationRemove(Defs/ThingDef[defName="Hopper"]/placeWorkers/li[text()="CorpseStarch.PlaceWorker_NextToCorpseHopperAccepter, CorpseStarch"]) failed
+file: D:\SteamLibrary\steamapps\workshop\content\294100\3567574370\1.6\Patches\RestrictHopperPlaceWorker.xml
+[Simple Prosthetics Rebalance] Patch operation Verse.PatchOperationFindMod([FSF] Vanilla Bionics Expansion) failed
+file: D:\SteamLibrary\steamapps\workshop\content\294100\2973240489\Patches\VBE_Patches.xml
+[Progression: Warfare] Patch operation Verse.PatchOperationReplace(Defs/ResearchProjectDef[defName="VWE_Longbow"]/description) failed
+file: D:\SteamLibrary\steamapps\workshop\content\294100\3422293321\Mods and Shit\VE Weapons\Patches\ve weapons research patches.xml
+Texture '' has dimensions (1470 x 1961) which are not multiples of 4. Compress will not work.
+Could not resolve cross-reference: No Verse.SoundDef named VFE_Shot_InfernoSpewer found to give to Verse.VerbProperties VerbProperties(flame thrower) (using undefined sound instead)
+Could not resolve cross-reference to Verse.ThingDef named VFEArch_CellDoor (wanter=relatedBuildCommands)
+Could not resolve cross-reference to Verse.ThingDef named VFEArch_CellDoor (wanter=relatedBuildCommands)
+Could not resolve cross-reference to Verse.ThingDef named VFEArch_CellDoor (wanter=relatedBuildCommands)
+Could not resolve cross-reference to Verse.ResearchProjectDef named Gothicstyle_Vampire_Furniture (wanter=researchPrerequisites)
+Could not resolve cross-reference to Verse.ThingDef named VFEArch_CellDoor (wanter=relatedBuildCommands)
+Could not resolve cross-reference to Verse.ResearchProjectDef named Gothicstyle_Vampire_Furniture (wanter=researchPrerequisites)
+Could not resolve cross-reference to Verse.ResearchProjectDef named Gothicstyle_Vampire_Furniture (wanter=researchPrerequisites)
+Could not resolve cross-reference: No Verse.DesignatorDropdownGroupDef named NQoL_WindGeneratorGroup found to give to Verse.ThingDef Windmill
+Could not resolve cross-reference to Verse.ThingDef named VFEArch_CellDoor (wanter=relatedBuildCommands)
+Could not resolve cross-reference to Verse.ThingDef named VFEArch_CellDoor (wanter=relatedBuildCommands)
+Could not resolve cross-reference to Verse.ThingDef named VFEArch_CellDoor (wanter=relatedBuildCommands)
+Could not resolve cross-reference to Verse.ThingDef named VFEArch_CellDoor (wanter=relatedBuildCommands)
+Could not resolve cross-reference to Verse.ThingDef named VFEArch_CellDoor (wanter=relatedBuildCommands)
+Could not resolve cross-reference to Verse.ThingDef named VFEArch_CellDoor (wanter=relatedBuildCommands)
+Could not resolve cross-reference to Verse.BuildableDef named MUS_Gothicstyle_CoffinBed_Third (wanter=hiddenDesignators)
+Could not resolve cross-reference: No Verse.BuildableDef named MUS_Gothicstyle_CoffinBed_Third found to give to VFEProps.PropDef ferny_musgothic78
+[Glittertech Expansion] Thing defs omitted for overclocking: Gun_EMRGTurret, Gun_AdvancedTT, NAT_Gun_RustedMiniTurret, NAT_Gun_RustedAutoTurret, NAT_Gun_RustedSniperTurret, NAT_Gun_RustedFoamTurret
+Knowledge data was missing key EMSM_GeneSeed_Basement. Adding it...
+Knowledge data was missing key EMSM_GeneSeed_Operation_Initial. Adding it...
+Knowledge data was missing key EMSM_GeneSeed_Fragement. Adding it...
+Knowledge data was missing key EMSM_GeneSeed_Operation_Upgrade. Adding it...
+Knowledge data was missing key EMSM_ApparelRestrictions. Adding it...
+Knowledge data was missing key EMCM_GeneSeed_Basement. Adding it...
+Knowledge data was missing key EMCM_GeneSeed_Operation_Initial. Adding it...
+Knowledge data was missing key EMCM_GeneSeed_Fragement. Adding it...
+Knowledge data was missing key EMCM_GeneSeed_Operation_Upgrade. Adding it...
+Knowledge data was missing key EMCM_ApparelRestrictions. Adding it...
+Mod Progression: Fantasy did not load any content. Following load folders were used:
+  - D:\SteamLibrary\steamapps\workshop\content\294100\3415411259
+Could not execute post-long-event action. Exception: System.Collections.Generic.KeyNotFoundException: The given key '-1§Vanilla' was not present in the dictionary.
+[Ref B11E4718]
+ [0x00010] in <51fded79cd284d4d911c5949aff4cb21>:0 
+ [0x00000] in <51fded79cd284d4d911c5949aff4cb21>:0 
+  at System.Collections.Generic.Dictionary`2[TKey,TValue].get_Item (TKey key) [0x0001e] in <51fded79cd284d4d911c5949aff4cb21>:0 
+  at VBE.ModCompat.LoadRimThemesImages () [0x002ae] in <93e469b1367b46ccbec8b054e26aae25>:0 
+  at VBE.VBEMod.Initialize () [0x00076] in <93e469b1367b46ccbec8b054e26aae25>:0 
+  at Verse.LongEventHandler.ExecuteToExecuteWhenFinished () [0x0007c] in <46372f5dadbf4af8939e608076251180>:0 
+FactionDef Insect must have at least one pawnGroupMaker with kindDef 'Peaceful', or 'permanentEnemy', 'isPlayer' or 'hidden' should be set to true. Otherwise no guests from this faction will arrive. This is a misconfiguration in Core.
+FactionDef Gha_Syndicate must have at least one pawnGroupMaker with kindDef 'Peaceful', or 'permanentEnemy', 'isPlayer' or 'hidden' should be set to true. Otherwise no guests from this faction will arrive. This is a misconfiguration in Protocol Anomaly: Syndicate.
+[Map Mode Framework] Assembly for Geological Landforms loaded. Will load compatibility patches.
+[Map Mode Framework] Assembly for ReGrowth 2 loaded. Will load compatibility patches.
+[Map Mode Framework] Loading assemblies of patched mods done. Total assemblies loaded: 2
+[Map Mode Framework] BiomesKitWorldLayer [ReGrowthCore] not found. Render patch not applied.
+Quarry:: Total 7 quarryable terrain found, processed: Sandstone, Granite, Limestone, Slate, Marble, Vacstone, Compressed vacstone
+Translation data for language English has 142 errors. Generate translation report for more info.
+[SmashPhil.VehicleFramework] Applying compatibility patch for CaesarV6.DamageIndicators. Active: Yes
+[SmashPhil.VehicleFramework] Applying compatibility patch for ludeon.rimworld.odyssey. Active: Yes
+[SmashPhil.VehicleFramework] Applying compatibility patch for VanillaExpanded.VCEF. Active: Yes
+[VehicleFramework] version 1.6.2144
+[XML Extensions] Initialized 13 SettingsMenuDef(s) and found 14 unused key(s) from 3 mod(s)
+[XML Extensions] 20530 total patch operations run in 136393ms, 3 failed
+[XML Extensions] Emitted 13 mod class(es)
+KCSG has Created 8884 symbolDefs for vanilla and DLCs
+[CarryCapacityFixed] :: CarryCapacity Patch Complete.
+Damage Indicators initialized.
+[Dynamic Diplomacy] DD loaded
+[GlitterTech] Added MineableTitanium to long-range scanner mineral list.
+[LayeredApparel.ExosuitPatch] Harmony patches applied.
+[TrueTerrainColors v1.12.24] Loaded cached true colors for 1225 terrain defs from file.
+[TrueTerrainColors v1.12.24] Extracted true colors from 147 terrain defs in 0.02 seconds.
+PickUpAndHaul v1.1.2¼ welcomes you to RimWorld with pointless logspam.
+[Quality Of Building] patching
+QualityBuilder: JobDefOf.Deconstruct driverClass = JobDriver_Deconstruct
+Compatibility-Patch for MintMenu architect is active.
+Compatibility-Patch for MintMenu research is active.
+Allow patch: RIMMSqol:ActiveTip_TipRect[TipWindowMaxWidth]
+Allow patch: RIMMSqol:Alert_Active[HiddenAlerts]
+Allow patch: RIMMSqol:ArchitectButtonFix[ArchitectButtonVisibility]
+Allow patch: RIMMSqol:CompPowerTrader_PowerOn[PowerTraderZero]
+Allow patch: RIMMSqol:CompPowerTrader_ResetPowerVars[PowerTraderZero]
+Allow patch: RIMMSqol:CompPowerTrader_ReceiveCompSignal[PowerTraderZero]
+Allow patch: RIMMSqol:CompPowerTrader_PostSpawnSetup[PowerTraderZero]
+Allow patch: RIMMSqol:CompBreakdownable_Notify_Repaired[PowerTraderZero]
+Allow patch: RIMMSqol:DefMapSaveStateFixRecordDef[DefMap]
+Allow patch: RIMMSqol:DefMapSaveStateFixWorkTypeDef[DefMap]
+Allow patch: RIMMSqol:Designator_Dropdown_ProcessInput[DesignatorDropdown]
+Allow patch: RIMMSqol:ArchitectCategoryTab_DesignationTabOnGUI[DesignatorDropdown]
+Allow patch: RIMMSqol:Designator_Place_DoExtraGuiControls[RIMMSQoL.HideRotationControls]
+Allow patch: RIMMSqol:ExpectationsUtility_CurrentExpectationFor[PawnValueExpectations]
+Allow patch: RIMMSqol:FloatMenuDecorations_Designator_Dropdown_ProcessInput[FloatMenuDecorations]
+Allow patch: RIMMSqol:FloatMenuDecorations_Designator_Build_ProcessInput[FloatMenuDecorations]
+Allow patch: RIMMSqol:GlobalControlsUtility_DoDate[GlobalControls]
+Allow patch: RIMMSqol:LetterStack_ReceiveLetter[HiddenAlerts]
+Allow patch: RIMMSqol:XmlInheritance_Resolve
+Allow patch: RIMMSqol:MainButtonsRoot_MainButtonsOnGUI[RIMMSQoL.KeyBindings]
+Allow patch: RIMMSqol:MainTabWindow_Research_DrawRightRect[ResearchTabDrawer]
+Allow patch: RIMMSqol:MainTabWindow_Research_PostOpen[ResearchTabDrawer]
+Allow patch: RIMMSqol:Messages_AcceptsMessage[HiddenAlerts]
+Allow patch: RIMMSqol:PawnGraphicSet_ResolveAllGraphics[RIMMSQoL.PawnPackRendering]
+Allow patch: RIMMSqol:PanwRenderer_DrawEquipmentAiming[PawnApparelRendering]
+Allow patch: RIMMSqol:PlaySettings_DoPlaySettingsGlobalControls[GlobalControls]
+Allow patch: RIMMSqol:PreventAnimalFamilies_Pawn_RelationsTracker_AddDirectRelation[PreventAnimalFamilies]
+Allow patch: RIMMSqol:PreventAnimalFamilies_TaleRecorder_RecordTale[PreventAnimalFamilies]
+Allow patch: RIMMSqol:PreventTamenessDecay_Pawn_TrainingTracker_TrainingTrackerTickRare[StopTamenessDecay]
+Allow patch: RIMMSqol:ReplaceNumericTextboxesInt[NumericTextboxes]
+Allow patch: RIMMSqol:ReplaceNumericTextboxesFloat[NumericTextboxes]
+Allow patch: RIMMSqol:RoofCollapseUtility_WithinRangeOfRoofHolder[RoofCollapse]
+Allow patch: RIMMSqol:RoofCollapseCellsFinder_CheckCollapseFlyingRoofs_1[RoofCollapse]
+Allow patch: RIMMSqol:RoofCollapseCellsFinder_CheckCollapseFlyingRoofs_2[RoofCollapse]
+Allow patch: RIMMSqol:SnowUtility_MovementTicksAddOn[WeatherBuildupMovementTicksAddOn]
+Allow patch: RIMMSqol:SpawnRemnantColony[RemnantColony]
+Allow patch: RIMMSqol:DisplayConfirmationDialog[RemnantColony]
+Allow patch: RIMMSqol:Text_ClampTextWithEllipsis[NumericTextboxes]
+Allow patch: RIMMSqol:ThingFilter_SetAllow_StuffCategoryDef[ThingFilterBugfix]
+Allow patch: RIMMSqol:ThingForbiddenPredicatesFix[ForbidByContext]
+Allow patch: RIMMSqol:ThinkResultContextFood1[ForbidByContext]
+Allow patch: RIMMSqol:ThinkResultContextFood2[ForbidByContext]
+Allow patch: RIMMSqol:ThinkResultContextFood3[ForbidByContext]
+Allow patch: RIMMSqol:ThinkResultContextFood4[ForbidByContext]
+Allow patch: RIMMSqol:ThinkResultContextRecover[ForbidByContext]
+Allow patch: RIMMSqol:TrackLevelUp[TrackLevelUp]
+Allow patch: RIMMSqol:StopSkillDecay[StopSkillDecay]
+Allow patch: RIMMSqol:SkillRecord_LearningSaturatedToday[StopSkillDecay]
+Allow patch: RIMMSqol:SkillUI_GetSkillDescription[StopSkillDecay]
+Allow patch: RIMMSqol:WorkGiver_DoBill_TryFindBestBillIngredientsInSet_AllowMix[DoBillIngredientOverflow]
+Allow patch: RIMMSqol.translations:LanguageChangeListener[LanguageChangeListener]
+Allow patch: RIMMSqol.storyteller:MapDeiniter_Deinit[Storyteller]
+Allow patch: RIMMSqol.storyteller:Storyteller_StorytellerTick[Storyteller]
+Allow patch: RIMMSqol.remnantcolony:Dialog_FormCaravan_Notify_ChoseRoute[City]
+Allow patch: RIMMSqol.remnantcolony:Dialog_FormCaravan_Get_CurrentTile[City]
+Allow patch: RIMMSqol.performance.worldpawngc:WorldPawnGC_WorldPawnGCTick[WorldPawnGC]
+Allow patch: RIMMSqol.performance.worldpawngc:WorldPawnGC_RunGC[WorldPawnGC]
+Allow patch: RIMMSqol.performance.worldpawngc:WorldPawnGC_LogDotgraph[WorldPawnGC]
+Allow patch: RIMMSqol.performance.worldpawngc:WorldPawnGC_PawnGCDebugResults[WorldPawnGC]
+Allow patch: RIMMSqol.performance.pawn_rotationtracker:Pawn_RotationTracker_Face[PawnRotation]
+Allow patch: RIMMSqol.performance.pawn_rotationtracker:Pawn_RotationTracker_FaceCell[PawnRotation]
+Patched: 10
+[StuffMassMatters]: Cached 11 stuffcategories
+[Utility Columns] - Patching...
+[UseThisInstead]: Found 0 replacements
+[VGE] Initializing replace Stuff compat finished. 1 checks were updated to exclude Vac Checkpoints.
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001EB31EB7030.dll
+[IAintBuildingThat] Making all Verse.TerrainDefs hideable
+[IAintBuildingThat] Making all Verse.ThingDefs hideable
+[Material Sub-Menu] RIMMSqol detected! Revert relevant patches.
+[ShowMeYourHands]: RIMMSqol loaded, will remove their destructive Prefixes for the rotation-methods
+[Spaceports] Messing around with reflection and DBH...
+[Spaceports] Okay, showtime!
+[Spaceports] Hospitality FOUND, attempting to patch...
+[Spaceports] Attempting to postfix Verse.AI.Group.LordMaker.MakeNewLord...
+[Spaceports] Attempting to postfix Verse.AI.Group.LordManager.ExposeData...
+[Spaceports] Attempting to prefix Hospitality.IncidentWorker_VisitorGroup.TryExecuteWorker...
+[Spaceports] Trader Ships not found, patches bypassed.
+Tried to use an uninitialized DefOf of type StatDefOf. DefOfs are initialized right after all defs all loaded. Uninitialized DefOfs will return only nulls. (hint: don't use DefOfs as default field values in Defs, try to resolve them in ResolveReferences() instead)
+[Map Preview v1.12.24] Detected potential conflict: The mod "Dlc collaboration - Void universe" (VU_Patch) adds a destructive patch that will likely override or break some functionality of Map Preview.
+Patch method: static System.Boolean VoidUniverse.Patch_Asteroid::prefix(Verse.Map map, RimWorld.GenStep_Asteroid __instance, Verse.GenStepParams parms)
+Target method: System.Void RimWorld.GenStep_Asteroid::SpawnOres(Verse.Map map, Verse.GenStepParams parms)
+[Geological Landforms v1.7.11] Detected potential conflict: The mod "Worldbuilder" (WorldbuilderMod) adds a destructive patch that will likely override or break some functionality of Geological Landforms.
+Patch method: static System.Boolean Worldbuilder.Page_CreateWorldParams_DoWindowContents_Patch::Prefix(RimWorld.Page_CreateWorldParams __instance, UnityEngine.Rect rect)
+Target method: virtual System.Void RimWorld.Page_CreateWorldParams::DoWindowContents(UnityEngine.Rect rect)
+[Geological Landforms v1.7.11] Found landform data in the following mods: Geological Landforms
+[Geological Landforms v1.7.11] Loaded 44 landforms of which 0 are edited and 0 are custom.
+[LunarFramework v1.1.17] Processed 13 Harmony patches in 4985 ms.
+Unloading 5 Unused Serialized files (Serialized files now loaded: 27)
+MVCF successfully applied 65 patches
+[Fortified] 涂装着色器加载成功 Fortified/StandardPaintable
+Lagless Lamps - C#
+[Lagless Lamps]Patching complete!
+OnLevelWasLoaded was found on ModInitializerComponent
+This message has been deprecated and will be removed in a later version of Unity.
+Add a delegate to SceneManager.sceneLoaded instead to get notifications after scene loading has completed
+Starting loading graphics: 0 - 2/26/2026 4:11:22 AM
+Finished loading graphics - 2/26/2026 4:11:22 AM
+Starting baking StaticAtlases - 2/26/2026 4:11:22 AM
+Unloading 937 unused Assets to reduce memory usage. Loaded Objects now: 152378.
+Total: 2866.729500 ms (FindLiveObjects: 189.731900 ms CreateObjectMapping: 53.729500 ms MarkObjects: 2613.439500 ms  DeleteObjects: 9.828300 ms)
+
+CharacterEditor v1.6.3 initializing...
+updating labels for english...
+loading pawn slot content from file...
+character editor instance created
+checking editor settings...
+bodysizes genes are active
+CharacterEditor v1.6.3 ...done
+[MSE2] Some prostheses that have not been patched were detected in mods: Core, Royalty, Crypto Bionics [Forked], Glitter Tech, Vanilla Races Expanded - Android, Alpha Implants, Expanded Prosthetics and Organ Engineering - Forked, [FSF] Vanilla Bionics Expansion, Vanilla Genetics Expanded, Vanilla Ideology Expanded - Memes and Structures, A Dog Said... Animal Prosthetics 2, MIM - WH40k Augmetics, . They will default to vanilla behaviour.
+
+<BionicJaw> from "Core": tongue
+<Denture> from "Core": tongue
+<DrillArm> from "Royalty": clavicle, arm, humerus, radius, hand, finger
+<CB_CryptonicSiphonArm> from "Crypto Bionics [Forked]": clavicle, arm, humerus, radius, hand, finger
+<CB_CryptonicAegisArm> from "Crypto Bionics [Forked]": clavicle, arm, humerus, radius, hand, finger
+<CB_CryptonicLeg> from "Crypto Bionics [Forked]": femur, tibia, foot, toe
+<GTArm> from "Glitter Tech": clavicle, arm, humerus, radius, hand, finger
+<GTHand> from "Glitter Tech": finger
+<GTDentures> from "Glitter Tech": tongue
+<GTLeg> from "Glitter Tech": femur, tibia, foot, toe
+<GTFoot> from "Glitter Tech": toe
+<VREA_ArtificialJaw> from "Vanilla Races Expanded - Android": tongue
+<VREA_AndroidLeg> from "Vanilla Races Expanded - Android": femur, tibia, foot, toe
+<VREA_AndroidFoot> from "Vanilla Races Expanded - Android": toe
+<VREA_AndroidArm> from "Vanilla Races Expanded - Android": humerus, radius, hand, finger
+<VREA_AndroidHand> from "Vanilla Races Expanded - Android": finger
+<AI_AnimalTentacle> from "Alpha Implants": paw, foot, femur, tibia, toe, hoof, front claw, rear claw, left pincer, right pincer, left pincer, right pincer, left pincer, right pincer, humerus, radius, hand, finger, front claw
+<AI_AnimalAcidSpray> from "Alpha Implants": tongue, tusk, tusk, fangs
+<AI_AnimalFoamSpray> from "Alpha Implants": tongue, tusk, tusk, fangs
+<AI_AnimalFireSpew> from "Alpha Implants": tongue, tusk, tusk, fangs
+<AI_AnimalVenomFangs> from "Alpha Implants": tongue, tusk, tusk, fangs
+<AI_AnimalArchotechLeg> from "Alpha Implants": paw, foot, femur, tibia, toe, hoof, front claw, rear claw, left pincer, right pincer, left pincer, right pincer, left pincer, right pincer
+<AI_AnimalArchotechArm> from "Alpha Implants": humerus, radius, hand, finger, front claw
+<AI_AnimalArchotechTail> from "Alpha Implants": spikes, stinger, stinger
+<AI_AnimalBionicLeg> from "Alpha Implants": paw, foot, femur, tibia, toe, hoof, front claw, rear claw, left pincer, right pincer, left pincer, right pincer, left pincer, right pincer
+<AI_AnimalBionicArm> from "Alpha Implants": humerus, radius, hand, finger, front claw
+<AI_AnimalBionicTail> from "Alpha Implants": spikes, stinger, stinger
+<AI_AnimalBionicJaw> from "Alpha Implants": tongue, tusk, tusk, fangs
+<AI_AnimalBionicNose> from "Alpha Implants": horn
+<AI_AnimalBionicBeak> from "Alpha Implants": nose
+<AI_WoodenLimb> from "Alpha Implants": paw, foot, femur, tibia, toe, hoof, front claw, rear claw, humerus, radius, hand, finger, front claw, left pincer, right pincer, left pincer, right pincer, left pincer, right pincer
+<AI_AnimalDenture> from "Alpha Implants": tongue, tusk, tusk, fangs
+<AI_ClothTail> from "Alpha Implants": spikes, stinger, stinger
+<AI_AnimalProstheticLeg> from "Alpha Implants": paw, foot, femur, tibia, toe, hoof, front claw, rear claw, left pincer, right pincer, left pincer, right pincer, left pincer, right pincer
+<AI_AnimalProstheticArm> from "Alpha Implants": humerus, radius, hand, finger, front claw, humerus, radius, hand, finger, front claw
+<AI_AnimalProstheticTail> from "Alpha Implants": spikes, stinger, stinger
+<AI_AnimalProstheticJaw> from "Alpha Implants": tongue, tusk, tusk, fangs
+<AI_AnimalProstheticBeak> from "Alpha Implants": nose
+<AI_AnimalJump> from "Alpha Implants": paw, foot, femur, tibia, toe, hoof, front claw, rear claw, left pincer, right pincer, left pincer, right pincer, left pincer, right pincer
+<AdvancedBionicJaw> from "Expanded Prosthetics and Organ Engineering - Forked": tongue
+<SilentJaw> from "Expanded Prosthetics and Organ Engineering - Forked": tongue
+<HydraulicJaw> from "Expanded Prosthetics and Organ Engineering - Forked": tongue
+<FSFArchotechJaw> from "[FSF] Vanilla Bionics Expansion": tongue
+<GR_BearLeg> from "Vanilla Genetics Expanded": paw, foot, femur, tibia, toe, hoof, front claw, rear claw, left pincer, right pincer, left pincer, right pincer, left pincer, right pincer
+<GR_LizardLeg> from "Vanilla Genetics Expanded": paw, foot, femur, tibia, toe, hoof, front claw, rear claw, left pincer, right pincer, left pincer, right pincer, left pincer, right pincer
+<GR_ThrumboLeg> from "Vanilla Genetics Expanded": paw, foot, femur, tibia, toe, hoof, front claw, rear claw, left pincer, right pincer, left pincer, right pincer, left pincer, right pincer
+<GR_ScytherTail> from "Vanilla Genetics Expanded": spikes, stinger
+<GR_MechaTail> from "Vanilla Genetics Expanded": spikes, stinger
+<GR_RodentNose> from "Vanilla Genetics Expanded": horn
+<GR_InsectoidPheromones> from "Vanilla Genetics Expanded": horn
+<GR_MiniatureThrumboHorn> from "Vanilla Genetics Expanded": horn
+<GR_WolfJaws> from "Vanilla Genetics Expanded": tusk, fangs, nose
+<GR_InsectMandibles> from "Vanilla Genetics Expanded": tusk, fangs, nose
+<GR_ThrumboJaws> from "Vanilla Genetics Expanded": tusk, fangs, nose
+<GR_BearClaws> from "Vanilla Genetics Expanded": finger
+<GR_DiggingBearClaws> from "Vanilla Genetics Expanded": finger
+<GR_DevouringJaws> from "Vanilla Genetics Expanded": tongue
+<GR_VenomousFangs> from "Vanilla Genetics Expanded": tongue
+<VME_FleshcraftedArmHediff> from "Vanilla Ideology Expanded - Memes and Structures": humerus, radius, hand, finger
+<VME_FleshcraftedHandHediff> from "Vanilla Ideology Expanded - Memes and Structures": finger
+<VME_FleshcraftedFootHediff> from "Vanilla Ideology Expanded - Memes and Structures": toe
+<VME_FleshcraftedLegHediff> from "Vanilla Ideology Expanded - Memes and Structures": femur, tibia, foot, toe
+<VME_FleshcraftedJawHediff> from "Vanilla Ideology Expanded - Memes and Structures": tongue
+<HydraulicJawAnimal> from "A Dog Said... Animal Prosthetics 2": tusk
+<ArtificialNoseAnimal> from "A Dog Said... Animal Prosthetics 2": horn
+<BionicJawAnimal> from "A Dog Said... Animal Prosthetics 2": tusk
+<EMWH_AugmeticArm> from "MIM - WH40k Augmetics": clavicle, arm, humerus, radius, hand, finger
+<EMWH_AugmeticLeg> from "MIM - WH40k Augmetics": femur, tibia, foot, toe
+<EMWH_AugmeticRespirator> from "MIM - WH40k Augmetics": tongue
+<EMWH_ScribeTines> from "MIM - WH40k Augmetics": finger
+<EMWH_KarrikianLockArm> from "MIM - WH40k Augmetics": clavicle, arm, humerus, radius, hand, finger
+<EMWH_BladeTines> from "MIM - WH40k Augmetics": finger
+<EMWH_IronGob> from "MIM - WH40k Augmetics": tongue
+<VREA_Neck> from "???": head, skull, brain, eye, ear, nose, jaw, tongue
+<VREA_Shoulder> from "???": clavicle, arm, humerus, radius, hand, finger
+[MSE2] Ignoring unsupported sub-parts:
+SimpleProstheticArm: Clavicle
+SimpleProstheticForearm: Humerus, Radius
+SimpleProstheticLeg: Femur, Tibia
+SimpleProstheticForearmAnimal: Humerus, Radius
+BionicLegAnimal: VAEWaste_LeftPincer, VAEWaste_RightPincer
+SimpleProstheticLegAnimal: Femur, Tibia, VAEWaste_LeftPincer, VAEWaste_RightPincer
+NQoL---------------------------------------------------------------------------------------------------------------------------------------------------------NQoL
+NQoL - Version: '2.2.2' - For RimWorld: '1.6' - Last Updated: '9.12.2025'
+NQoL - Using Setting Profile: 'NiilosQoL'
+NQoL [W] - 'Prepatcher' version has changed! Current version: '1.2.0', Last tested version: '1.2.0.0', Compatibility should be re-tested.
+NQoL [W] - Potentially harmful type or method detected: 'Verse.Log.Error' has patches: 'Prefix' (Destructive prefix) from class: 'Log_Error_Patch' from mod: 'FasterGameLoading' / 'taranchuk.fastergameloading' / 'Faster Game Loading - Continued'
+Graphics.CopyTexture called with invalid destination mip level (got 2, have 2 mips)
+Graphics.CopyTexture called with invalid destination mip level (got 2, have 2 mips)
+Graphics.CopyTexture called with invalid destination mip level (got 2, have 2 mips)
+Graphics.CopyTexture called with invalid destination mip level (got 2, have 2 mips)
+Graphics.CopyTexture called with invalid destination mip level (got 2, have 2 mips)
+Graphics.CopyTexture called with invalid destination mip level (got 2, have 2 mips)
+Graphics.CopyTexture called with invalid destination mip level (got 2, have 2 mips)
+NQoL [W] - Potentially harmful type or method detected: 'Verse.Log.Error' has patches: 'Prefix' (Destructive prefix) from class: 'Log_Error_Patch' from mod: '0ModSettingsFramework' / 'oskarpotocki.vanillafactionsexpanded.core' / 'Vanilla Expanded Framework'
+NQoL [W] - Mod: 'Adaptive Storage Neolithic Module' is not compatible with the current RimWorld version: '1.6' Supported versions: '1.5, 1.4'
+NQoL [W] - Mod: 'Arsenal of Ideology' is not compatible with the current RimWorld version: '1.6' Supported versions: '1.5, 1.4, 1.3'
+NQoL [W] - Mod: 'Better Vanilla Masking' is not compatible with the current RimWorld version: '1.6' Supported versions: '1.4, 1.3, 1.2'
+Graphics.CopyTexture called with invalid destination mip level (got 2, have 2 mips)
+NQoL [W] - 'Dubs Bad Hygiene' version has changed! Current version: '3.1.2800', Last tested versions: '3.0.2777 / 2.7.7366', Compatibility should be re-tested.
+NQoL [W] - 'Dubs Rimatomics' version has changed! Current version: '1.7.3551', Last tested versions: '1.7.3539 / 1.7.7368', Compatibility should be re-tested.
+NQoL [W] - 'Elite Bionics Framework' version has changed! Current version: '6.0.7', Last tested version: '5.3.1.0', Compatibility should be re-tested.
+Graphics.CopyTexture called with invalid destination mip level (got 2, have 2 mips)
+Graphics.CopyTexture called with invalid destination mip level (got 2, have 2 mips)
+NQoL [W] - Mod: 'Quality Cooldown' is not compatible with the current RimWorld version: '1.6' Supported versions: '1.4, 1.3, 1.2, 1.1, 1.0'
+NQoL [W] - Mod: 'RenameColony' is not compatible with the current RimWorld version: '1.6' Supported versions: '1.4, 1.3, 1.2, 1.1, 1.0'
+NQoL [W] - Mod: 'Roo's HD Glasses Hairstyles' is not compatible with the current RimWorld version: '1.6' Supported versions: '1.5, 1.4, 1.3'
+NQoL [W] - Mod: 'Roo's HD Hairstyles' is not compatible with the current RimWorld version: '1.6' Supported versions: '1.5, 1.4, 1.3, 1.2, 1.1, 1.0'
+Graphics.CopyTexture called with invalid destination mip level (got 2, have 2 mips)
+Graphics.CopyTexture called with invalid destination mip level (got 2, have 2 mips)
+Graphics.CopyTexture called with invalid destination mip level (got 2, have 2 mips)
+Graphics.CopyTexture called with invalid destination mip level (got 2, have 2 mips)
+Graphics.CopyTexture called with invalid destination mip level (got 2, have 2 mips)
+Could not allocate memory: System out of memory!
+Trying to allocate: 16777216B with 16 alignment. MemoryLabel: Texture
+Allocation happened at: Line:72 in 
+Memory overview
+
+[ ALLOC_TEMP_TLS ] used: 0B | peak: 0B | reserved: 10289152B 
+[ ALLOC_DEFAULT ] used: 1091651944B | peak: 0B | reserved: 1149247488B 
+[ ALLOC_TEMP_JOB_1_FRAME ] used: 0B | peak: 0B | reserved: 0B 
+[ ALLOC_TEMP_JOB_2_FRAMES ] used: 0B | peak: 0B | reserved: 0B 
+[ ALLOC_TEMP_JOB_4_FRAMES (JobTemp) ] used: 0B | peak: 0B | reserved: 23068672B 
+[ ALLOC_TEMP_JOB_ASYNC (Background) ] used: 79B | peak: 0B | reserved: 10485760B 
+[ ALLOC_GFX ] used: 218804840B | peak: 0B | reserved: 307245056B 
+[ ALLOC_CACHEOBJECTS ] used: 67204552B | peak: 0B | reserved: 75497472B 
+[ ALLOC_TYPETREE ] used: 608176B | peak: 0B | reserved: 4194304B 
+Could not allocate memory: System out of memory!
+Trying to allocate: 16777216B with 16 alignment. MemoryLabel: Texture
+Allocation happened at: Line:72 in 
+Memory overview
+
+[ ALLOC_TEMP_TLS ] used: 0B | peak: 0B | reserved: 10289152B 
+[ ALLOC_DEFAULT ] used: 1091651944B | peak: 0B | reserved: 1149247488B 
+[ ALLOC_TEMP_JOB_1_FRAME ] used: 0B | peak: 0B | reserved: 0B 
+[ ALLOC_TEMP_JOB_2_FRAMES ] used: 0B | peak: 0B | reserved: 0B 
+[ ALLOC_TEMP_JOB_4_FRAMES (JobTemp) ] used: 0B | peak: 0B | reserved: 23068672B 
+[ ALLOC_TEMP_JOB_ASYNC (Background) ] used: 79B | peak: 0B | reserved: 10485760B 
+[ ALLOC_GFX ] used: 218804840B | peak: 0B | reserved: 307245056B 
+[ ALLOC_CACHEOBJECTS ] used: 67204552B | peak: 0B | reserved: 75497472B 
+[ ALLOC_TYPETREE ] used: 608176B | peak: 0B | reserved: 4194304B 
+Crash!!!
+SymInit: Symbol-SearchPath: '.;D:\SteamLibrary\steamapps\common\RimWorld;D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/Plugins\x86_64;D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/Plugins;D:\SteamLibrary\steamapps\common\RimWorld;C:\WINDOWS;C:\WINDOWS\system32;', symOptions: 534, UserName: 'andre'
+OS-Version: 10.0.0
+D:\SteamLibrary\steamapps\common\RimWorld\RimWorldWin64.exe:RimWorldWin64.exe (00007FF7F1250000), size: 688128 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 2022.3.35.4614
+C:\WINDOWS\SYSTEM32\ntdll.dll:ntdll.dll (00007FF8C75A0000), size: 2523136 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7824
+C:\WINDOWS\System32\KERNEL32.DLL:KERNEL32.DLL (00007FF8C5FD0000), size: 823296 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7705
+C:\WINDOWS\System32\KERNELBASE.dll:KERNELBASE.dll (00007FF8C40B0000), size: 4132864 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7824
+D:\SteamLibrary\steamapps\common\RimWorld\UnityPlayer.dll:UnityPlayer.dll (00007FF860C90000), size: 31911936 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 2022.3.35.4614
+C:\WINDOWS\System32\USER32.dll:USER32.dll (00007FF8C6EF0000), size: 1859584 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7705
+C:\WINDOWS\System32\win32u.dll:win32u.dll (00007FF8C4DE0000), size: 159744 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7705
+C:\WINDOWS\System32\GDI32.dll:GDI32.dll (00007FF8C5C20000), size: 176128 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7705
+C:\WINDOWS\System32\gdi32full.dll:gdi32full.dll (00007FF8C5160000), size: 1224704 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7705
+C:\WINDOWS\System32\msvcp_win.dll:msvcp_win.dll (00007FF8C4000000), size: 667648 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7623
+C:\WINDOWS\System32\ucrtbase.dll:ucrtbase.dll (00007FF8C4EA0000), size: 1355776 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7623
+C:\WINDOWS\System32\ole32.dll:ole32.dll (00007FF8C5340000), size: 1667072 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7824
+C:\WINDOWS\System32\combase.dll:combase.dll (00007FF8C71D0000), size: 3694592 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7705
+C:\WINDOWS\System32\RPCRT4.dll:RPCRT4.dll (00007FF8C6DD0000), size: 1146880 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7705
+C:\WINDOWS\SYSTEM32\VERSION.dll:VERSION.dll (00007FF8BE0B0000), size: 45056 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.1150
+C:\WINDOWS\System32\SHLWAPI.dll:SHLWAPI.dll (00007FF8C6A60000), size: 421888 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7824
+C:\WINDOWS\System32\Windows.Storage.dll:Windows.Storage.dll (00007FF8C4570000), size: 8794112 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7840
+C:\WINDOWS\System32\advapi32.dll:advapi32.dll (00007FF8C5B50000), size: 737280 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7705
+C:\WINDOWS\System32\msvcrt.dll:msvcrt.dll (00007FF8C7120000), size: 692224 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 7.0.26100.7623
+C:\WINDOWS\System32\sechost.dll:sechost.dll (00007FF8C5C50000), size: 679936 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7623
+C:\WINDOWS\System32\SETUPAPI.dll:SETUPAPI.dll (00007FF8C54E0000), size: 4755456 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7705
+C:\WINDOWS\System32\SHELL32.dll:SHELL32.dll (00007FF8C6230000), size: 7675904 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7840
+C:\WINDOWS\System32\wintypes.dll:wintypes.dll (00007FF8C4FF0000), size: 1482752 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7705
+C:\WINDOWS\System32\OLEAUT32.dll:OLEAUT32.dll (00007FF8C5D60000), size: 880640 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7705
+C:\WINDOWS\System32\IMM32.dll:IMM32.dll (00007FF8C6990000), size: 200704 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7309
+C:\WINDOWS\SYSTEM32\OPENGL32.dll:OPENGL32.dll (00007FF839760000), size: 1114112 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7705
+C:\WINDOWS\SYSTEM32\WINMM.dll:WINMM.dll (00007FF8B5BA0000), size: 217088 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7309
+C:\WINDOWS\System32\CRYPT32.dll:CRYPT32.dll (00007FF8C3E80000), size: 1536000 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7309
+C:\WINDOWS\System32\WS2_32.dll:WS2_32.dll (00007FF8C6BD0000), size: 475136 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7623
+C:\WINDOWS\SYSTEM32\bcrypt.dll:bcrypt.dll (00007FF8C3D70000), size: 172032 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7623
+C:\WINDOWS\SYSTEM32\WINHTTP.dll:WINHTTP.dll (00007FF8BE6A0000), size: 1208320 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7705
+C:\WINDOWS\SYSTEM32\HID.DLL:HID.DLL (00007FF8C2330000), size: 61440 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.1150
+C:\WINDOWS\SYSTEM32\dwmapi.dll:dwmapi.dll (00007FF8C1D80000), size: 200704 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7705
+C:\WINDOWS\SYSTEM32\GLU32.dll:GLU32.dll (00007FF863EA0000), size: 184320 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.1150
+C:\WINDOWS\SYSTEM32\dxcore.dll:dxcore.dll (00007FF8C1AD0000), size: 278528 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7705
+C:\Program Files (x86)\Steam\gameoverlayrenderer64.dll:gameoverlayrenderer64.dll (00007FF8A8700000), size: 1753088 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.38.46.31
+C:\WINDOWS\System32\PSAPI.DLL:PSAPI.DLL (00007FF8C5C10000), size: 32768 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.1
+C:\WINDOWS\SYSTEM32\CFGMGR32.dll:CFGMGR32.dll (00007FF8C39F0000), size: 356352 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7309
+C:\WINDOWS\SYSTEM32\kernel.appcore.dll:kernel.appcore.dll (00007FF8C2C20000), size: 110592 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7705
+C:\WINDOWS\System32\bcryptPrimitives.dll:bcryptPrimitives.dll (000001E1B2BC0000), size: 675840 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7623
+C:\WINDOWS\system32\uxtheme.dll:uxtheme.dll (00007FF8C19F0000), size: 700416 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7824
+C:\WINDOWS\System32\shcore.dll:shcore.dll (00007FF8C6C50000), size: 1007616 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7824
+C:\WINDOWS\SYSTEM32\profapi.dll:profapi.dll (000001E1B18E0000), size: 167936 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7309
+D:\SteamLibrary\steamapps\common\RimWorld\MonoBleedingEdge\EmbedRuntime\mono-2.0-bdwgc.dll:mono-2.0-bdwgc.dll (00007FF82AE50000), size: 10825728 (result: 0), SymType: '-deferred-', PDB: ''
+C:\WINDOWS\SYSTEM32\iphlpapi.dll:iphlpapi.dll (00007FF8C2640000), size: 212992 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7705
+C:\WINDOWS\System32\MSCTF.dll:MSCTF.dll (00007FF8C60C0000), size: 1437696 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7705
+C:\WINDOWS\SYSTEM32\d3d11.dll:d3d11.dll (00007FF8C0AB0000), size: 2498560 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7705
+C:\WINDOWS\SYSTEM32\dxgi.dll:dxgi.dll (00007FF8C1B20000), size: 1294336 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7705
+C:\WINDOWS\SYSTEM32\powrprof.dll:powrprof.dll (00007FF8C3CE0000), size: 385024 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.3912
+C:\WINDOWS\SYSTEM32\UMPDC.dll:UMPDC.dll (00007FF8C3CC0000), size: 81920 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7019
+C:\WINDOWS\SYSTEM32\directxdatabasehelper.dll:directxdatabasehelper.dll (00007FF8BE820000), size: 405504 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7824
+C:\WINDOWS\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_adc55ecfca814224\nvldumdx.dll:nvldumdx.dll (00007FF8BD620000), size: 802816 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 32.0.15.9186
+C:\WINDOWS\SYSTEM32\msasn1.dll:msasn1.dll (00007FF8C3590000), size: 77824 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7623
+C:\WINDOWS\SYSTEM32\cryptnet.dll:cryptnet.dll (00007FF8BDED0000), size: 241664 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7309
+C:\WINDOWS\SYSTEM32\cryptbase.dll:cryptbase.dll (00007FF8C3460000), size: 49152 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7623
+C:\WINDOWS\SYSTEM32\wldp.dll:wldp.dll (00007FF8C3520000), size: 430080 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7705
+C:\WINDOWS\SYSTEM32\drvstore.dll:drvstore.dll (00007FF8BDBE0000), size: 1548288 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7705
+C:\WINDOWS\SYSTEM32\devobj.dll:devobj.dll (00007FF8C39C0000), size: 184320 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.1150
+C:\WINDOWS\System32\wintrust.dll:wintrust.dll (00007FF8C4E10000), size: 532480 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7705
+C:\WINDOWS\System32\imagehlp.dll:imagehlp.dll (00007FF8C6AE0000), size: 131072 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.4202
+C:\WINDOWS\SYSTEM32\CRYPTSP.dll:CRYPTSP.dll (00007FF8C3470000), size: 110592 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7705
+C:\WINDOWS\system32\rsaenh.dll:rsaenh.dll (00007FF8C2B80000), size: 233472 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7705
+C:\WINDOWS\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_adc55ecfca814224\nvgpucomp64.dll:nvgpucomp64.dll (00007FF8B7E00000), size: 80736256 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 32.0.15.9186
+C:\WINDOWS\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_adc55ecfca814224\Display.NvContainer\NvMessageBus.dll:NvMessageBus.dll (00007FF8A74C0000), size: 3551232 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 3.15.3538.9611
+C:\WINDOWS\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_adc55ecfca814224\NvMemMapStoragex.dll:NvMemMapStoragex.dll (00007FF8B2530000), size: 1245184 (result: 0), SymType: '-deferred-', PDB: ''
+C:\WINDOWS\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_adc55ecfca814224\nvwgf2umx.dll:nvwgf2umx.dll (00007FF8A9370000), size: 84860928 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 32.0.15.9186
+C:\WINDOWS\system32\nvspcap64.dll:nvspcap64.dll (00007FF8565E0000), size: 1339392 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 11.0.6.383
+C:\WINDOWS\SYSTEM32\ntmarta.dll:ntmarta.dll (00007FF8C2D40000), size: 221184 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7019
+C:\WINDOWS\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_adc55ecfca814224\nvppex.dll:nvppex.dll (00007FF855D90000), size: 1798144 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 32.0.15.9186
+C:\WINDOWS\System32\clbcatq.dll:clbcatq.dll (00007FF8C6B10000), size: 720896 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 2001.12.10941.16384
+C:\WINDOWS\system32\wbem\wbemprox.dll:wbemprox.dll (00007FF8A4BC0000), size: 73728 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7705
+C:\WINDOWS\SYSTEM32\wbemcomn.dll:wbemcomn.dll (00007FF8B24B0000), size: 499712 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7019
+C:\WINDOWS\system32\wbem\wbemsvc.dll:wbemsvc.dll (00007FF8A4880000), size: 86016 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7705
+C:\WINDOWS\system32\wbem\fastprox.dll:fastprox.dll (00007FF8A4060000), size: 987136 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7705
+C:\WINDOWS\SYSTEM32\amsi.dll:amsi.dll (00007FF8A2510000), size: 118784 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7309
+C:\WINDOWS\SYSTEM32\USERENV.dll:USERENV.dll (00007FF8C3240000), size: 176128 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7309
+C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.26010.5-0\MpOav.dll:MpOav.dll (00007FF8A1950000), size: 663552 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 4.18.26010.5
+C:\WINDOWS\System32\MMDevApi.dll:MMDevApi.dll (00007FF8BD530000), size: 622592 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7705
+C:\WINDOWS\SYSTEM32\AUDIOSES.DLL:AUDIOSES.DLL (00007FF8B6F60000), size: 1785856 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7705
+C:\WINDOWS\SYSTEM32\resourcepolicyclient.dll:resourcepolicyclient.dll (00007FF8C1F10000), size: 81920 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7309
+D:\SteamLibrary\steamapps\common\RimWorld\RimWorldWin64_Data\Plugins\x86_64\lib_burst_generated.dll:lib_burst_generated.dll (00007FF8A8900000), size: 126976 (result: 0), SymType: '-deferred-', PDB: ''
+C:\WINDOWS\SYSTEM32\xinput1_3.dll:xinput1_3.dll (0000000000400000), size: 122880 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 9.18.944.0
+C:\WINDOWS\SYSTEM32\dcomp.dll:dcomp.dll (00007FF8C0D20000), size: 2236416 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7705
+C:\WINDOWS\SYSTEM32\Microsoft.Internal.WarpPal.dll:Microsoft.Internal.WarpPal.dll (00007FF8BFA50000), size: 102400 (result: 0), SymType: '-deferred-', PDB: ''
+C:\WINDOWS\SYSTEM32\textinputframework.dll:textinputframework.dll (00007FF8A26C0000), size: 1347584 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7705
+D:\SteamLibrary\steamapps\common\RimWorld\RimWorldWin64_Data\Plugins\x86_64\steam_api64.dll:steam_api64.dll (00007FF8A6AD0000), size: 311296 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 6.91.21.57
+C:\Program Files (x86)\Steam\steamclient64.dll:steamclient64.dll (00007FF829400000), size: 25927680 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.38.46.31
+C:\WINDOWS\SYSTEM32\MSWSOCK.dll:MSWSOCK.dll (00007FF8C3190000), size: 438272 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7705
+C:\WINDOWS\SYSTEM32\Secur32.dll:Secur32.dll (00007FF8C1860000), size: 53248 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7705
+C:\Program Files (x86)\Steam\vstdlib_s64.dll:vstdlib_s64.dll (00007FF83A320000), size: 790528 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.38.46.31
+C:\Program Files (x86)\Steam\tier0_s64.dll:tier0_s64.dll (00007FF83E560000), size: 1687552 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.38.46.31
+C:\WINDOWS\SYSTEM32\SSPICLI.DLL:SSPICLI.DLL (00007FF8C2EC0000), size: 299008 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7309
+C:\Windows\System32\Windows.UI.dll:Windows.UI.dll (00007FF8A2560000), size: 1400832 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7840
+C:\WINDOWS\SYSTEM32\Msacm32.DLL:Msacm32.DLL (00007FF855230000), size: 135168 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7019
+C:\WINDOWS\SYSTEM32\winmmbase.dll:winmmbase.dll (00007FF827E00000), size: 225280 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7705
+C:\Windows\System32\l3codeca.acm:l3codeca.acm (00007FF8C16C0000), size: 118784 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 1.9.0.401
+C:\WINDOWS\System32\NSI.dll:NSI.dll (00007FF8C7110000), size: 40960 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7705
+C:\WINDOWS\SYSTEM32\dhcpcsvc6.DLL:dhcpcsvc6.DLL (00007FF8BE660000), size: 122880 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7705
+C:\WINDOWS\SYSTEM32\dhcpcsvc.DLL:dhcpcsvc.DLL (00007FF8BE3B0000), size: 143360 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7705
+C:\WINDOWS\SYSTEM32\DNSAPI.dll:DNSAPI.dll (00007FF8C2680000), size: 1228800 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7705
+C:\Windows\System32\rasadhlp.dll:rasadhlp.dll (00007FF8BD330000), size: 45056 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7705
+C:\WINDOWS\System32\fwpuclnt.dll:fwpuclnt.dll (00007FF8BD970000), size: 548864 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7705
+C:\WINDOWS\SYSTEM32\gpapi.dll:gpapi.dll (00007FF8C3200000), size: 200704 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7705
+C:\WINDOWS\SYSTEM32\dbghelp.dll:dbghelp.dll (00007FF8B5110000), size: 2367488 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.5074
+
+========== OUTPUTTING STACK TRACE ==================
+
+0x00007FF861D242C1 (UnityPlayer) UnityMain
+0x00007FF861D24647 (UnityPlayer) UnityMain
+SymInit: Symbol-SearchPath: '.;D:\SteamLibrary\steamapps\common\RimWorld;D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/Plugins\x86_64;D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/Plugins;D:\SteamLibrary\steamapps\common\RimWorld;C:\WINDOWS;C:\WINDOWS\system32;', symOptions: 534, UserName: 'andre'
+OS-Version: 10.0.0
+D:\SteamLibrary\steamapps\common\RimWorld\RimWorldWin64.exe:RimWorldWin64.exe (00007FF7F1250000), size: 688128 (result: 0), SymType: '-exported-', PDB: 'D:\SteamLibrary\steamapps\common\RimWorld\RimWorldWin64.exe', fileVersion: 2022.3.35.4614
+C:\WINDOWS\SYSTEM32\ntdll.dll:ntdll.dll (00007FF8C75A0000), size: 2523136 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\ntdll.dll', fileVersion: 10.0.26100.7824
+C:\WINDOWS\System32\KERNEL32.DLL:KERNEL32.DLL (00007FF8C5FD0000), size: 823296 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\KERNEL32.DLL', fileVersion: 10.0.26100.7705
+C:\WINDOWS\System32\KERNELBASE.dll:KERNELBASE.dll (00007FF8C40B0000), size: 4132864 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\KERNELBASE.dll', fileVersion: 10.0.26100.7824
+D:\SteamLibrary\steamapps\common\RimWorld\UnityPlayer.dll:UnityPlayer.dll (00007FF860C90000), size: 31911936 (result: 0), SymType: '-exported-', PDB: 'D:\SteamLibrary\steamapps\common\RimWorld\UnityPlayer.dll', fileVersion: 2022.3.35.4614
+C:\WINDOWS\System32\USER32.dll:USER32.dll (00007FF8C6EF0000), size: 1859584 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\USER32.dll', fileVersion: 10.0.26100.7705
+C:\WINDOWS\System32\win32u.dll:win32u.dll (00007FF8C4DE0000), size: 159744 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\win32u.dll', fileVersion: 10.0.26100.7705
+C:\WINDOWS\System32\GDI32.dll:GDI32.dll (00007FF8C5C20000), size: 176128 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\GDI32.dll', fileVersion: 10.0.26100.7705
+C:\WINDOWS\System32\gdi32full.dll:gdi32full.dll (00007FF8C5160000), size: 1224704 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\gdi32full.dll', fileVersion: 10.0.26100.7705
+C:\WINDOWS\System32\msvcp_win.dll:msvcp_win.dll (00007FF8C4000000), size: 667648 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\msvcp_win.dll', fileVersion: 10.0.26100.7623
+C:\WINDOWS\System32\ucrtbase.dll:ucrtbase.dll (00007FF8C4EA0000), size: 1355776 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\ucrtbase.dll', fileVersion: 10.0.26100.7623
+C:\WINDOWS\System32\ole32.dll:ole32.dll (00007FF8C5340000), size: 1667072 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\ole32.dll', fileVersion: 10.0.26100.7824
+C:\WINDOWS\System32\combase.dll:combase.dll (00007FF8C71D0000), size: 3694592 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\combase.dll', fileVersion: 10.0.26100.7705
+C:\WINDOWS\System32\RPCRT4.dll:RPCRT4.dll (00007FF8C6DD0000), size: 1146880 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\RPCRT4.dll', fileVersion: 10.0.26100.7705
+C:\WINDOWS\SYSTEM32\VERSION.dll:VERSION.dll (00007FF8BE0B0000), size: 45056 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\VERSION.dll', fileVersion: 10.0.26100.1150
+C:\WINDOWS\System32\SHLWAPI.dll:SHLWAPI.dll (00007FF8C6A60000), size: 421888 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\SHLWAPI.dll', fileVersion: 10.0.26100.7824
+C:\WINDOWS\System32\Windows.Storage.dll:Windows.Storage.dll (00007FF8C4570000), size: 8794112 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\Windows.Storage.dll', fileVersion: 10.0.26100.7840
+C:\WINDOWS\System32\advapi32.dll:advapi32.dll (00007FF8C5B50000), size: 737280 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\advapi32.dll', fileVersion: 10.0.26100.7705
+C:\WINDOWS\System32\msvcrt.dll:msvcrt.dll (00007FF8C7120000), size: 692224 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\msvcrt.dll', fileVersion: 7.0.26100.7623
+C:\WINDOWS\System32\sechost.dll:sechost.dll (00007FF8C5C50000), size: 679936 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\sechost.dll', fileVersion: 10.0.26100.7623
+C:\WINDOWS\System32\SETUPAPI.dll:SETUPAPI.dll (00007FF8C54E0000), size: 4755456 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\SETUPAPI.dll', fileVersion: 10.0.26100.7705
+C:\WINDOWS\System32\SHELL32.dll:SHELL32.dll (00007FF8C6230000), size: 7675904 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\SHELL32.dll', fileVersion: 10.0.26100.7840
+C:\WINDOWS\System32\wintypes.dll:wintypes.dll (00007FF8C4FF0000), size: 1482752 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\wintypes.dll', fileVersion: 10.0.26100.7705
+C:\WINDOWS\System32\OLEAUT32.dll:OLEAUT32.dll (00007FF8C5D60000), size: 880640 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\OLEAUT32.dll', fileVersion: 10.0.26100.7705
+C:\WINDOWS\System32\IMM32.dll:IMM32.dll (00007FF8C6990000), size: 200704 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\IMM32.dll', fileVersion: 10.0.26100.7309
+C:\WINDOWS\SYSTEM32\OPENGL32.dll:OPENGL32.dll (00007FF839760000), size: 1114112 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\OPENGL32.dll', fileVersion: 10.0.26100.7705
+C:\WINDOWS\SYSTEM32\WINMM.dll:WINMM.dll (00007FF8B5BA0000), size: 217088 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\WINMM.dll', fileVersion: 10.0.26100.7309
+C:\WINDOWS\System32\CRYPT32.dll:CRYPT32.dll (00007FF8C3E80000), size: 1536000 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\CRYPT32.dll', fileVersion: 10.0.26100.7309
+C:\WINDOWS\System32\WS2_32.dll:WS2_32.dll (00007FF8C6BD0000), size: 475136 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\WS2_32.dll', fileVersion: 10.0.26100.7623
+C:\WINDOWS\SYSTEM32\bcrypt.dll:bcrypt.dll (00007FF8C3D70000), size: 172032 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\bcrypt.dll', fileVersion: 10.0.26100.7623
+C:\WINDOWS\SYSTEM32\WINHTTP.dll:WINHTTP.dll (00007FF8BE6A0000), size: 1208320 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\WINHTTP.dll', fileVersion: 10.0.26100.7705
+C:\WINDOWS\SYSTEM32\HID.DLL:HID.DLL (00007FF8C2330000), size: 61440 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\HID.DLL', fileVersion: 10.0.26100.1150
+C:\WINDOWS\SYSTEM32\dwmapi.dll:dwmapi.dll (00007FF8C1D80000), size: 200704 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\dwmapi.dll', fileVersion: 10.0.26100.7705
+C:\WINDOWS\SYSTEM32\GLU32.dll:GLU32.dll (00007FF863EA0000), size: 184320 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\GLU32.dll', fileVersion: 10.0.26100.1150
+C:\WINDOWS\SYSTEM32\dxcore.dll:dxcore.dll (00007FF8C1AD0000), size: 278528 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\dxcore.dll', fileVersion: 10.0.26100.7705
+C:\Program Files (x86)\Steam\gameoverlayrenderer64.dll:gameoverlayrenderer64.dll (00007FF8A8700000), size: 1753088 (result: 0), SymType: '-exported-', PDB: 'C:\Program Files (x86)\Steam\gameoverlayrenderer64.dll', fileVersion: 10.38.46.31
+C:\WINDOWS\System32\PSAPI.DLL:PSAPI.DLL (00007FF8C5C10000), size: 32768 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\PSAPI.DLL', fileVersion: 10.0.26100.1
+C:\WINDOWS\SYSTEM32\CFGMGR32.dll:CFGMGR32.dll (00007FF8C39F0000), size: 356352 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\CFGMGR32.dll', fileVersion: 10.0.26100.7309
+C:\WINDOWS\SYSTEM32\kernel.appcore.dll:kernel.appcore.dll (00007FF8C2C20000), size: 110592 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\kernel.appcore.dll', fileVersion: 10.0.26100.7705
+C:\WINDOWS\System32\bcryptPrimitives.dll:bcryptPrimitives.dll (000001E1B2BC0000), size: 675840 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\bcryptPrimitives.dll', fileVersion: 10.0.26100.7623
+C:\WINDOWS\system32\uxtheme.dll:uxtheme.dll (00007FF8C19F0000), size: 700416 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\system32\uxtheme.dll', fileVersion: 10.0.26100.7824
+C:\WINDOWS\System32\shcore.dll:shcore.dll (00007FF8C6C50000), size: 1007616 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\shcore.dll', fileVersion: 10.0.26100.7824
+C:\WINDOWS\SYSTEM32\profapi.dll:profapi.dll (000001E1B18E0000), size: 167936 (result: 0), SymType: '-nosymbols-', PDB: 'C:\WINDOWS\SYSTEM32\profapi.dll', fileVersion: 10.0.26100.7309
+D:\SteamLibrary\steamapps\common\RimWorld\MonoBleedingEdge\EmbedRuntime\mono-2.0-bdwgc.dll:mono-2.0-bdwgc.dll (00007FF82AE50000), size: 10825728 (result: 0), SymType: '-exported-', PDB: 'D:\SteamLibrary\steamapps\common\RimWorld\MonoBleedingEdge\EmbedRuntime\mono-2.0-bdwgc.dll'
+C:\WINDOWS\SYSTEM32\iphlpapi.dll:iphlpapi.dll (00007FF8C2640000), size: 212992 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\iphlpapi.dll', fileVersion: 10.0.26100.7705
+C:\WINDOWS\System32\MSCTF.dll:MSCTF.dll (00007FF8C60C0000), size: 1437696 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\MSCTF.dll', fileVersion: 10.0.26100.7705
+C:\WINDOWS\SYSTEM32\d3d11.dll:d3d11.dll (00007FF8C0AB0000), size: 2498560 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\d3d11.dll', fileVersion: 10.0.26100.7705
+C:\WINDOWS\SYSTEM32\dxgi.dll:dxgi.dll (00007FF8C1B20000), size: 1294336 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\dxgi.dll', fileVersion: 10.0.26100.7705
+C:\WINDOWS\SYSTEM32\powrprof.dll:powrprof.dll (00007FF8C3CE0000), size: 385024 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\powrprof.dll', fileVersion: 10.0.26100.3912
+C:\WINDOWS\SYSTEM32\UMPDC.dll:UMPDC.dll (00007FF8C3CC0000), size: 81920 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\UMPDC.dll', fileVersion: 10.0.26100.7019
+C:\WINDOWS\SYSTEM32\directxdatabasehelper.dll:directxdatabasehelper.dll (00007FF8BE820000), size: 405504 (result: 0), SymType: '-nosymbols-', PDB: 'C:\WINDOWS\SYSTEM32\directxdatabasehelper.dll', fileVersion: 10.0.26100.7824
+C:\WINDOWS\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_adc55ecfca814224\nvldumdx.dll:nvldumdx.dll (00007FF8BD620000), size: 802816 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_adc55ecfca814224\nvldumdx.dll', fileVersion: 32.0.15.9186
+C:\WINDOWS\SYSTEM32\msasn1.dll:msasn1.dll (00007FF8C3590000), size: 77824 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\msasn1.dll', fileVersion: 10.0.26100.7623
+C:\WINDOWS\SYSTEM32\cryptnet.dll:cryptnet.dll (00007FF8BDED0000), size: 241664 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\cryptnet.dll', fileVersion: 10.0.26100.7309
+C:\WINDOWS\SYSTEM32\cryptbase.dll:cryptbase.dll (00007FF8C3460000), size: 49152 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\cryptbase.dll', fileVersion: 10.0.26100.7623
+C:\WINDOWS\SYSTEM32\wldp.dll:wldp.dll (00007FF8C3520000), size: 430080 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\wldp.dll', fileVersion: 10.0.26100.7705
+C:\WINDOWS\SYSTEM32\drvstore.dll:drvstore.dll (00007FF8BDBE0000), size: 1548288 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\drvstore.dll', fileVersion: 10.0.26100.7705
+C:\WINDOWS\SYSTEM32\devobj.dll:devobj.dll (00007FF8C39C0000), size: 184320 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\devobj.dll', fileVersion: 10.0.26100.1150
+C:\WINDOWS\System32\wintrust.dll:wintrust.dll (00007FF8C4E10000), size: 532480 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\wintrust.dll', fileVersion: 10.0.26100.7705
+C:\WINDOWS\System32\imagehlp.dll:imagehlp.dll (00007FF8C6AE0000), size: 131072 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\imagehlp.dll', fileVersion: 10.0.26100.4202
+C:\WINDOWS\SYSTEM32\CRYPTSP.dll:CRYPTSP.dll (00007FF8C3470000), size: 110592 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\CRYPTSP.dll', fileVersion: 10.0.26100.7705
+C:\WINDOWS\system32\rsaenh.dll:rsaenh.dll (00007FF8C2B80000), size: 233472 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\system32\rsaenh.dll', fileVersion: 10.0.26100.7705
+C:\WINDOWS\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_adc55ecfca814224\nvgpucomp64.dll:nvgpucomp64.dll (00007FF8B7E00000), size: 80736256 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_adc55ecfca814224\nvgpucomp64.dll', fileVersion: 32.0.15.9186
+C:\WINDOWS\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_adc55ecfca814224\Display.NvContainer\NvMessageBus.dll:NvMessageBus.dll (00007FF8A74C0000), size: 3551232 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_adc55ecfca814224\Display.NvContainer\NvMessageBus.dll', fileVersion: 3.15.3538.9611
+C:\WINDOWS\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_adc55ecfca814224\NvMemMapStoragex.dll:NvMemMapStoragex.dll (00007FF8B2530000), size: 1245184 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_adc55ecfca814224\NvMemMapStoragex.dll'
+C:\WINDOWS\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_adc55ecfca814224\nvwgf2umx.dll:nvwgf2umx.dll (00007FF8A9370000), size: 84860928 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_adc55ecfca814224\nvwgf2umx.dll', fileVersion: 32.0.15.9186
+C:\WINDOWS\system32\nvspcap64.dll:nvspcap64.dll (00007FF8565E0000), size: 1339392 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\system32\nvspcap64.dll', fileVersion: 11.0.6.383
+C:\WINDOWS\SYSTEM32\ntmarta.dll:ntmarta.dll (00007FF8C2D40000), size: 221184 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\ntmarta.dll', fileVersion: 10.0.26100.7019
+C:\WINDOWS\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_adc55ecfca814224\nvppex.dll:nvppex.dll (00007FF855D90000), size: 1798144 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_adc55ecfca814224\nvppex.dll', fileVersion: 32.0.15.9186
+C:\WINDOWS\System32\clbcatq.dll:clbcatq.dll (00007FF8C6B10000), size: 720896 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\clbcatq.dll', fileVersion: 2001.12.10941.16384
+C:\WINDOWS\system32\wbem\wbemprox.dll:wbemprox.dll (00007FF8A4BC0000), size: 73728 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\system32\wbem\wbemprox.dll', fileVersion: 10.0.26100.7705
+C:\WINDOWS\SYSTEM32\wbemcomn.dll:wbemcomn.dll (00007FF8B24B0000), size: 499712 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\wbemcomn.dll', fileVersion: 10.0.26100.7019
+C:\WINDOWS\system32\wbem\wbemsvc.dll:wbemsvc.dll (00007FF8A4880000), size: 86016 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\system32\wbem\wbemsvc.dll', fileVersion: 10.0.26100.7705
+C:\WINDOWS\system32\wbem\fastprox.dll:fastprox.dll (00007FF8A4060000), size: 987136 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\system32\wbem\fastprox.dll', fileVersion: 10.0.26100.7705
+C:\WINDOWS\SYSTEM32\amsi.dll:amsi.dll (00007FF8A2510000), size: 118784 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\amsi.dll', fileVersion: 10.0.26100.7309
+C:\WINDOWS\SYSTEM32\USERENV.dll:USERENV.dll (00007FF8C3240000), size: 176128 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\USERENV.dll', fileVersion: 10.0.26100.7309
+C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.26010.5-0\MpOav.dll:MpOav.dll (00007FF8A1950000), size: 663552 (result: 0), SymType: '-exported-', PDB: 'C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.26010.5-0\MpOav.dll', fileVersion: 4.18.26010.5
+C:\WINDOWS\System32\MMDevApi.dll:MMDevApi.dll (00007FF8BD530000), size: 622592 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\MMDevApi.dll', fileVersion: 10.0.26100.7705
+C:\WINDOWS\SYSTEM32\AUDIOSES.DLL:AUDIOSES.DLL (00007FF8B6F60000), size: 1785856 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\AUDIOSES.DLL', fileVersion: 10.0.26100.7705
+C:\WINDOWS\SYSTEM32\resourcepolicyclient.dll:resourcepolicyclient.dll (00007FF8C1F10000), size: 81920 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\resourcepolicyclient.dll', fileVersion: 10.0.26100.7309
+D:\SteamLibrary\steamapps\common\RimWorld\RimWorldWin64_Data\Plugins\x86_64\lib_burst_generated.dll:lib_burst_generated.dll (00007FF8A8900000), size: 126976 (result: 0), SymType: '-exported-', PDB: 'D:\SteamLibrary\steamapps\common\RimWorld\RimWorldWin64_Data\Plugins\x86_64\lib_burst_generated.dll'
+C:\WINDOWS\SYSTEM32\xinput1_3.dll:xinput1_3.dll (0000000000400000), size: 122880 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\xinput1_3.dll', fileVersion: 9.18.944.0
+C:\WINDOWS\SYSTEM32\dcomp.dll:dcomp.dll (00007FF8C0D20000), size: 2236416 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\dcomp.dll', fileVersion: 10.0.26100.7705
+C:\WINDOWS\SYSTEM32\Microsoft.Internal.WarpPal.dll:Microsoft.Internal.WarpPal.dll (00007FF8BFA50000), size: 102400 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\Microsoft.Internal.WarpPal.dll'
+C:\WINDOWS\SYSTEM32\textinputframework.dll:textinputframework.dll (00007FF8A26C0000), size: 1347584 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\textinputframework.dll', fileVersion: 10.0.26100.7705
+D:\SteamLibrary\steamapps\common\RimWorld\RimWorldWin64_Data\Plugins\x86_64\steam_api64.dll:steam_api64.dll (00007FF8A6AD0000), size: 311296 (result: 0), SymType: '-exported-', PDB: 'D:\SteamLibrary\steamapps\common\RimWorld\RimWorldWin64_Data\Plugins\x86_64\steam_api64.dll', fileVersion: 6.91.21.57
+C:\Program Files (x86)\Steam\steamclient64.dll:steamclient64.dll (00007FF829400000), size: 25927680 (result: 0), SymType: '-exported-', PDB: 'C:\Program Files (x86)\Steam\steamclient64.dll', fileVersion: 10.38.46.31
+C:\WINDOWS\SYSTEM32\MSWSOCK.dll:MSWSOCK.dll (00007FF8C3190000), size: 438272 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\MSWSOCK.dll', fileVersion: 10.0.26100.7705
+C:\WINDOWS\SYSTEM32\Secur32.dll:Secur32.dll (00007FF8C1860000), size: 53248 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\Secur32.dll', fileVersion: 10.0.26100.7705
+C:\Program Files (x86)\Steam\vstdlib_s64.dll:vstdlib_s64.dll (00007FF83A320000), size: 790528 (result: 0), SymType: '-exported-', PDB: 'C:\Program Files (x86)\Steam\vstdlib_s64.dll', fileVersion: 10.38.46.31
+C:\Program Files (x86)\Steam\tier0_s64.dll:tier0_s64.dll (00007FF83E560000), size: 1687552 (result: 0), SymType: '-exported-', PDB: 'C:\Program Files (x86)\Steam\tier0_s64.dll', fileVersion: 10.38.46.31
+C:\WINDOWS\SYSTEM32\SSPICLI.DLL:SSPICLI.DLL (00007FF8C2EC0000), size: 299008 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\SSPICLI.DLL', fileVersion: 10.0.26100.7309
+C:\Windows\System32\Windows.UI.dll:Windows.UI.dll (00007FF8A2560000), size: 1400832 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\Windows.UI.dll', fileVersion: 10.0.26100.7840
+C:\WINDOWS\SYSTEM32\Msacm32.DLL:Msacm32.DLL (00007FF855230000), size: 135168 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\Msacm32.DLL', fileVersion: 10.0.26100.7019
+C:\WINDOWS\SYSTEM32\winmmbase.dll:winmmbase.dll (00007FF827E00000), size: 225280 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\winmmbase.dll', fileVersion: 10.0.26100.7705
+C:\Windows\System32\l3codeca.acm:l3codeca.acm (00007FF8C16C0000), size: 118784 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\l3codeca.acm', fileVersion: 1.9.0.401
+C:\WINDOWS\System32\NSI.dll:NSI.dll (00007FF8C7110000), size: 40960 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\NSI.dll', fileVersion: 10.0.26100.7705
+C:\WINDOWS\SYSTEM32\dhcpcsvc6.DLL:dhcpcsvc6.DLL (00007FF8BE660000), size: 122880 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\dhcpcsvc6.DLL', fileVersion: 10.0.26100.7705
+C:\WINDOWS\SYSTEM32\dhcpcsvc.DLL:dhcpcsvc.DLL (00007FF8BE3B0000), size: 143360 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\dhcpcsvc.DLL', fileVersion: 10.0.26100.7705
+C:\WINDOWS\SYSTEM32\DNSAPI.dll:DNSAPI.dll (00007FF8C2680000), size: 1228800 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\DNSAPI.dll', fileVersion: 10.0.26100.7705
+C:\Windows\System32\rasadhlp.dll:rasadhlp.dll (00007FF8BD330000), size: 45056 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\rasadhlp.dll', fileVersion: 10.0.26100.7705
+C:\WINDOWS\System32\fwpuclnt.dll:fwpuclnt.dll (00007FF8BD970000), size: 548864 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\fwpuclnt.dll', fileVersion: 10.0.26100.7705
+C:\WINDOWS\SYSTEM32\gpapi.dll:gpapi.dll (00007FF8C3200000), size: 200704 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\gpapi.dll', fileVersion: 10.0.26100.7705
+C:\WINDOWS\SYSTEM32\dbghelp.dll:dbghelp.dll (00007FF8B5110000), size: 2367488 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\dbghelp.dll', fileVersion: 10.0.26100.5074
+  ERROR: SymGetSymFromAddr64, GetLastError: 'Tentativa de acessar endereço inválido.' (Address: 00007FF860FEAE2D)
+0x00007FF860FEAE2D (UnityPlayer) (function-name not available)
+  ERROR: SymGetSymFromAddr64, GetLastError: 'Tentativa de acessar endereço inválido.' (Address: 00007FF860FEB0A7)
+0x00007FF860FEB0A7 (UnityPlayer) (function-name not available)
+  ERROR: SymGetSymFromAddr64, GetLastError: 'Tentativa de acessar endereço inválido.' (Address: 00007FF8610C8ADD)
+0x00007FF8610C8ADD (UnityPlayer) (function-name not available)
+  ERROR: SymGetSymFromAddr64, GetLastError: 'Tentativa de acessar endereço inválido.' (Address: 00007FF860FC6F98)
+0x00007FF860FC6F98 (UnityPlayer) (function-name not available)
+  ERROR: SymGetSymFromAddr64, GetLastError: 'Tentativa de acessar endereço inválido.' (Address: 00007FF86112ADF7)
+0x00007FF86112ADF7 (UnityPlayer) (function-name not available)
+  ERROR: SymGetSymFromAddr64, GetLastError: 'Tentativa de acessar endereço inválido.' (Address: 00007FF861124771)
+0x00007FF861124771 (UnityPlayer) (function-name not available)
+  ERROR: SymGetSymFromAddr64, GetLastError: 'Tentativa de acessar endereço inválido.' (Address: 00007FF860CD614A)
+0x00007FF860CD614A (UnityPlayer) (function-name not available)
+  ERROR: SymGetSymFromAddr64, GetLastError: 'Tentativa de acessar endereço inválido.' (Address: 00007FF861118A4F)
+0x00007FF861118A4F (UnityPlayer) (function-name not available)
+  ERROR: SymGetSymFromAddr64, GetLastError: 'Tentativa de acessar endereço inválido.' (Address: 00007FF8611194D3)
+0x00007FF8611194D3 (UnityPlayer) (function-name not available)
+  ERROR: SymGetSymFromAddr64, GetLastError: 'Tentativa de acessar endereço inválido.' (Address: 00007FF86111AE01)
+0x00007FF86111AE01 (UnityPlayer) (function-name not available)
+  ERROR: SymGetSymFromAddr64, GetLastError: 'Tentativa de acessar endereço inválido.' (Address: 00007FF860D13A00)
+0x00007FF860D13A00 (UnityPlayer) (function-name not available)
+0x000001E38A60B9D6 (Mono JIT Code) (wrapper managed-to-native) UnityEngine.Graphics:CopyTexture_Region (UnityEngine.Texture,int,int,int,int,int,int,UnityEngine.Texture,int,int,int,int)
+0x000001E38A60B893 (Mono JIT Code) UnityEngine.Graphics:CopyTexture (UnityEngine.Texture,int,int,int,int,int,int,UnityEngine.Texture,int,int,int,int)
+0x000001E3A0B60D53 (Mono JIT Code) Verse.StaticTextureAtlas:BuildMaskAtlas (UnityEngine.Rect[],bool)
+0x000001E3A0A8F2AB (Mono JIT Code) Verse.StaticTextureAtlas:Bake (bool)
+0x000001E3A0A8E3C3 (Mono JIT Code) FasterGameLoading.DelayedActions:<PerformActions>g__FlushBatch|10_0 (FasterGameLoading.DelayedActions/<>c__DisplayClass10_0&,FasterGameLoading.DelayedActions/<>c__DisplayClass10_1&)
+0x000001E3A0A8C11B (Mono JIT Code) FasterGameLoading.DelayedActions/<PerformActions>d__10:MoveNext ()
+0x000001E1AFAE0600 (Mono JIT Code) UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+0x000001E1AFAE072F (Mono JIT Code) (wrapper runtime-invoke) <Module>:runtime_invoke_void_object_intptr (object,intptr,intptr,intptr)
+0x00007FF82B0E4C1E (mono-2.0-bdwgc) mono_jit_set_domain
+0x00007FF82B01D254 (mono-2.0-bdwgc) mono_object_get_virtual_method
+0x00007FF82B01D3CC (mono-2.0-bdwgc) mono_runtime_invoke
+  ERROR: SymGetSymFromAddr64, GetLastError: 'Tentativa de acessar endereço inválido.' (Address: 00007FF861408E87)
+0x00007FF861408E87 (UnityPlayer) (function-name not available)
+  ERROR: SymGetSymFromAddr64, GetLastError: 'Tentativa de acessar endereço inválido.' (Address: 00007FF8610DA58D)
+0x00007FF8610DA58D (UnityPlayer) (function-name not available)
+  ERROR: SymGetSymFromAddr64, GetLastError: 'Tentativa de acessar endereço inválido.' (Address: 00007FF86124B198)
+0x00007FF86124B198 (UnityPlayer) (function-name not available)
+  ERROR: SymGetSymFromAddr64, GetLastError: 'Tentativa de acessar endereço inválido.' (Address: 00007FF86124B384)
+0x00007FF86124B384 (UnityPlayer) (function-name not available)
+  ERROR: SymGetSymFromAddr64, GetLastError: 'Tentativa de acessar endereço inválido.' (Address: 00007FF86124B8A2)
+0x00007FF86124B8A2 (UnityPlayer) (function-name not available)
+  ERROR: SymGetSymFromAddr64, GetLastError: 'Tentativa de acessar endereço inválido.' (Address: 00007FF86149E78B)
+0x00007FF86149E78B (UnityPlayer) (function-name not available)
+  ERROR: SymGetSymFromAddr64, GetLastError: 'Tentativa de acessar endereço inválido.' (Address: 00007FF8614A118B)
+0x00007FF8614A118B (UnityPlayer) (function-name not available)
+  ERROR: SymGetSymFromAddr64, GetLastError: 'Tentativa de acessar endereço inválido.' (Address: 00007FF8614A453B)
+0x00007FF8614A453B (UnityPlayer) (function-name not available)
+0x00007FF8614A47DB (UnityPlayer) UnityMain
+  ERROR: SymGetSymFromAddr64, GetLastError: 'Tentativa de acessar endereço inválido.' (Address: 00007FF7F12511F2)
+0x00007FF7F12511F2 (RimWorldWin64) (function-name not available)
+0x00007FF8C5FFE8D7 (KERNEL32) BaseThreadInitThunk
+0x00007FF8C762C40C (ntdll) RtlUserThreadStart
+
+========== END OF STACKTRACE ===========
+
+A crash has been intercepted by the crash handler. For call stack and other details, see the latest crash report generated in:
+ * C:/Users/andre/AppData/Local/Temp/Ludeon Studios/RimWorld by Ludeon Studios/Crashes
+NQoL [W] - Potentially harmful type or method detected: 'Verse.Log.Error' has patches: 'Prefix' (Destructive prefix) from class: 'Log_Error_Patch' from mod: '0ModSettingsFramework' / 'regrowth.botr.core' / 'ReGrowth 2'
